@@ -25,7 +25,8 @@ A "Class" is the ****definition**** portion of an Abstract Data Type (ADT) infor
 ```.cpp
 // Creating an instance of a class
 Person P;   // Now it's an object
-///
+```
+
 
 Object-oriented programming is more than just classes and objects. It is a whole programming paradigm based around objects (data structures) that contain data fields and methods which are logically related. Putting un-related data and / or methods together in a class does not fit the paradigm.
 
