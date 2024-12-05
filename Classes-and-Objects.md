@@ -2,7 +2,7 @@ Languages that support object-oriented programming typically use inheritance for
 
 ****1) Classes:**** Define a structure for the data and available procedures for a given type or class of object. This means that the class definition contains elements representing data packaged with the procedures (known as class methods) that manipulate / access the data. Simply put we package data and methods together.
 
-'''.cpp
+```.cpp
 // Class definition
 class Person{
    string first_name;
@@ -17,4 +17,4 @@ public:
    int getWeight();
    double getHeight();
 };
-'''
+```
