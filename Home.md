@@ -1,1 +1,0 @@
-This is a Wiki for Object Oriented programming.
