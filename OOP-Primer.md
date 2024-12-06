@@ -1,6 +1,4 @@
-## Assignment 4 - Basic OOP terminology
 
-#### Due: 12-06-2024 (Last Day of Class)
 
 I want you to start your own OOP primer that provides definitions and examples of all of the OOP concepts you see below (plus a few more I'm sure).
 
