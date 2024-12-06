@@ -40,3 +40,4 @@
 38. [Testing in OOP](Testing-in-OOP)  
 39. [UML Diagrams and Modeling](UML-Diagrams-and-Modeling)  
 40. [Virtual Functions](Virtual-Functions)
+41. [Resources](Resources)
