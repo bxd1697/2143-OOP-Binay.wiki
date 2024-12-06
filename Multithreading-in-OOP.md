@@ -4,6 +4,7 @@ Multithreading is the process of executing multiple threads concurrently to maxi
 ## Benefits:
 	•	Improves application responsiveness.
 	•	Optimizes resource usage by performing multiple operations simultaneously.
+```.cpp
 #include <iostream>
 #include <thread>
 using namespace std;
@@ -19,3 +20,4 @@ int main() {
     t2.join();
     return 0;
 }
+```
