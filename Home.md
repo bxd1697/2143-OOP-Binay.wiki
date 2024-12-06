@@ -4,7 +4,7 @@ Welcome to the 2143-OOP-Binay wiki!
 # Table of Contents
 
 1. [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces.md)  
-2. [Abstraction](Abstraction.md)  
+2. [Abstraction](Abstraction)  
 3. [Access Modifiers (Public, Private, Protected)](Access-Modifiers-Public-Private-Protected.md)  
 4. [Attributes / Properties](Attributes-Properties.md)  
 5. [Builder Pattern](Builder-Pattern.md)  
